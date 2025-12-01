@@ -46,6 +46,13 @@ body {
   font-family: var(--font-sans);
 }
 
+/* Prevent zooming on iOS when focusing inputs */
+@media screen and (max-width: 768px) {
+  input, select, textarea {
+    font-size: 16px !important;
+  }
+}
+
 /* Hide scrollbar for horizontal scrolling areas */
 .no-scrollbar::-webkit-scrollbar {
   display: none;
