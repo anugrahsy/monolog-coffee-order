@@ -1,0 +1,560 @@
+[
+  {
+    "id": "sig-1",
+    "name": "Monolog Coffee",
+    "category": "Monolog Signature",
+    "price": 20000,
+    "promoPrice": 17000,
+    "description": "Signature coffee blend",
+    "isBestSeller": true
+  },
+  {
+    "id": "sig-2",
+    "name": "Creamy Coffee",
+    "category": "Monolog Signature",
+    "price": 20000,
+    "promoPrice": 18000,
+    "description": "Creamy and smooth coffee",
+    "isBestSeller": false
+  },
+  {
+    "id": "sig-3",
+    "name": "Vanilla Blue Haze",
+    "category": "Monolog Signature",
+    "price": 20000,
+    "promoPrice": 20000,
+    "description": "Unique blue vanilla blend",
+    "isBestSeller": false
+  },
+  {
+    "id": "sig-4",
+    "name": "Peachy Pop Latte",
+    "category": "Monolog Signature",
+    "price": 20000,
+    "promoPrice": 20000,
+    "description": "Peach flavored latte",
+    "isBestSeller": false
+  },
+  {
+    "id": "sig-5",
+    "name": "Manggo Hazelnut",
+    "category": "Monolog Signature",
+    "price": 20000,
+    "promoPrice": 20000,
+    "description": "Mango and hazelnut fusion",
+    "isBestSeller": false
+  },
+  {
+    "id": "tea-1",
+    "name": "Lychee Tea",
+    "category": "Tea Series",
+    "price": 18000,
+    "promoPrice": 16000,
+    "description": "Fresh lychee tea",
+    "isBestSeller": true
+  },
+  {
+    "id": "tea-2",
+    "name": "Lemon Tea",
+    "category": "Tea Series",
+    "price": 13000,
+    "promoPrice": 12000,
+    "description": "Classic lemon tea",
+    "isBestSeller": false
+  },
+  {
+    "id": "tea-3",
+    "name": "Peach Tea",
+    "category": "Tea Series",
+    "price": 16000,
+    "promoPrice": 15000,
+    "description": "Sweet peach tea",
+    "isBestSeller": false
+  },
+  {
+    "id": "warm-1",
+    "name": "Mie Bangladesh Aceh/Original",
+    "category": "Warm Meal",
+    "price": 18000,
+    "promoPrice": null,
+    "description": "Mie viral dengan bumbu khas & rempah Aceh / Original",
+    "isBestSeller": true
+  },
+  {
+    "id": "warm-2",
+    "name": "Mie Kari Jepang",
+    "category": "Warm Meal",
+    "price": 18000,
+    "promoPrice": null,
+    "description": "Mi kuah kari Jepang autentik",
+    "isBestSeller": false
+  },
+  {
+    "id": "warm-3",
+    "name": "Mie Chili Oil",
+    "category": "Warm Meal",
+    "price": 20000,
+    "promoPrice": 20000,
+    "description": "Mi kenyal dengan chili oil pedas gurih",
+    "isBestSeller": true
+  },
+  {
+    "id": "warm-4",
+    "name": "Mie Goreng Monolog",
+    "category": "Warm Meal",
+    "price": 13000,
+    "promoPrice": null,
+    "description": "Secret recipe Monolog",
+    "isBestSeller": false
+  },
+  {
+    "id": "warm-5",
+    "name": "Mie Goreng Garlic Cheese",
+    "category": "Warm Meal",
+    "price": 20000,
+    "promoPrice": null,
+    "description": "Indomie goreng keju leleh creamy",
+    "isBestSeller": false
+  },
+  {
+    "id": "warm-6",
+    "name": "Mie Rebus Carbonara",
+    "category": "Warm Meal",
+    "price": 18000,
+    "promoPrice": null,
+    "description": "Mi kuah carbonara creamy",
+    "isBestSeller": false
+  },
+  {
+    "id": "warm-7",
+    "name": "Mie Rebus Monolog",
+    "category": "Warm Meal",
+    "price": 15000,
+    "promoPrice": null,
+    "description": "Carbonara style khas Monolog",
+    "isBestSeller": false
+  },
+  {
+    "id": "milk-1",
+    "name": "Creamy Choco",
+    "category": "Milkshake Series",
+    "price": 17000,
+    "promoPrice": 16000,
+    "description": "Rich chocolate milkshake",
+    "isBestSeller": true
+  },
+  {
+    "id": "milk-2",
+    "name": "Vanilla",
+    "category": "Milkshake Series",
+    "price": 16000,
+    "promoPrice": 15000,
+    "description": "Classic vanilla milkshake",
+    "isBestSeller": false
+  },
+  {
+    "id": "milk-3",
+    "name": "Taro",
+    "category": "Milkshake Series",
+    "price": 16000,
+    "promoPrice": 15000,
+    "description": "Sweet taro milkshake",
+    "isBestSeller": false
+  },
+  {
+    "id": "milk-4",
+    "name": "Matcha",
+    "category": "Milkshake Series",
+    "price": 17000,
+    "promoPrice": 16000,
+    "description": "Japanese matcha milkshake",
+    "isBestSeller": false
+  },
+  {
+    "id": "milk-5",
+    "name": "Red Velvet",
+    "category": "Milkshake Series",
+    "price": 16000,
+    "promoPrice": 15000,
+    "description": "Red velvet cake flavor",
+    "isBestSeller": false
+  },
+  {
+    "id": "milk-6",
+    "name": "Choco Vanilla",
+    "category": "Milkshake Series",
+    "price": 17000,
+    "promoPrice": 16000,
+    "description": "Chocolate and vanilla mix",
+    "isBestSeller": false
+  },
+  {
+    "id": "milk-7",
+    "name": "Choco Green",
+    "category": "Milkshake Series",
+    "price": 17000,
+    "promoPrice": 16000,
+    "description": "Chocolate and matcha mix",
+    "isBestSeller": false
+  },
+  {
+    "id": "milk-8",
+    "name": "Choco Taro",
+    "category": "Milkshake Series",
+    "price": 17000,
+    "promoPrice": 16000,
+    "description": "Chocolate and taro mix",
+    "isBestSeller": false
+  },
+  {
+    "id": "esp-1",
+    "name": "Americano",
+    "category": "Espresso Based",
+    "price": 13000,
+    "promoPrice": 12000,
+    "description": "Black coffee",
+    "isBestSeller": false
+  },
+  {
+    "id": "esp-2",
+    "name": "Affogato",
+    "category": "Espresso Based",
+    "price": 15000,
+    "promoPrice": 15000,
+    "description": "Espresso with ice cream",
+    "isBestSeller": false
+  },
+  {
+    "id": "esp-3",
+    "name": "Cappuccino",
+    "category": "Espresso Based",
+    "price": 20000,
+    "promoPrice": 18000,
+    "description": "Espresso with steamed milk foam",
+    "isBestSeller": true
+  },
+  {
+    "id": "esp-4",
+    "name": "Caffè Latte",
+    "category": "Espresso Based",
+    "price": 20000,
+    "promoPrice": 18000,
+    "description": "Espresso with steamed milk",
+    "isBestSeller": false
+  },
+  {
+    "id": "esp-5",
+    "name": "Mochaccino",
+    "category": "Espresso Based",
+    "price": 22000,
+    "promoPrice": 20000,
+    "description": "Espresso with chocolate and milk",
+    "isBestSeller": false
+  },
+  {
+    "id": "main-1",
+    "name": "Magelangan",
+    "category": "Main Course",
+    "price": 13000,
+    "promoPrice": null,
+    "description": "Nasi dan mie dengan condiment lengkap",
+    "isBestSeller": true
+  },
+  {
+    "id": "main-2",
+    "name": "Nasi Goreng Gila",
+    "category": "Main Course",
+    "price": 18000,
+    "promoPrice": null,
+    "description": "Nasi goreng pedas khas Jawa Tengah",
+    "isBestSeller": false
+  },
+  {
+    "id": "main-3",
+    "name": "Chicken Katsu Kari Jepang",
+    "category": "Main Course",
+    "price": 28000,
+    "promoPrice": null,
+    "description": "Ayam katsu dengan saus kari Jepang",
+    "isBestSeller": true
+  },
+  {
+    "id": "main-4",
+    "name": "Chicken Katsu Saos BBQ",
+    "category": "Main Course",
+    "price": 28000,
+    "promoPrice": null,
+    "description": "Katsu dengan saus BBQ",
+    "isBestSeller": false
+  },
+  {
+    "id": "main-5",
+    "name": "Ricebowl Ayam Mentega",
+    "category": "Main Course",
+    "price": 25000,
+    "promoPrice": null,
+    "description": "Ayam dadu saus mentega",
+    "isBestSeller": false
+  },
+  {
+    "id": "main-6",
+    "name": "Ricebowl Ayam Teriyaki",
+    "category": "Main Course",
+    "price": 25000,
+    "promoPrice": null,
+    "description": "Ayam teriyaki",
+    "isBestSeller": false
+  },
+  {
+    "id": "main-7",
+    "name": "Ricebowl Ayam Kecap",
+    "category": "Main Course",
+    "price": 25000,
+    "promoPrice": null,
+    "description": "Ayam kecap gurih pedas",
+    "isBestSeller": false
+  },
+  {
+    "id": "ref-1",
+    "name": "Lemon Citrus",
+    "category": "Refresher",
+    "price": 22000,
+    "promoPrice": 22000,
+    "description": "Refreshing lemon citrus drink",
+    "isBestSeller": false
+  },
+  {
+    "id": "ref-2",
+    "name": "Crimson Mint",
+    "category": "Refresher",
+    "price": 25000,
+    "promoPrice": 25000,
+    "description": "Minty crimson refresher",
+    "isBestSeller": false
+  },
+  {
+    "id": "ref-3",
+    "name": "Midnight Spark",
+    "category": "Refresher",
+    "price": 25000,
+    "promoPrice": 25000,
+    "description": "Sparkling midnight drink",
+    "isBestSeller": false
+  },
+  {
+    "id": "ref-4",
+    "name": "Mango Splash",
+    "category": "Refresher",
+    "price": 16000,
+    "promoPrice": 16000,
+    "description": "Splash of mango",
+    "isBestSeller": true
+  },
+  {
+    "id": "ref-5",
+    "name": "Mango Tropic Shot",
+    "category": "Refresher",
+    "price": 22000,
+    "promoPrice": 22000,
+    "description": "Tropical mango shot",
+    "isBestSeller": false
+  },
+  {
+    "id": "ref-6",
+    "name": "Shirley Strawberry",
+    "category": "Refresher",
+    "price": 16000,
+    "promoPrice": 16000,
+    "description": "Strawberry refresher",
+    "isBestSeller": false
+  },
+  {
+    "id": "ref-7",
+    "name": "Electric Blue",
+    "category": "Refresher",
+    "price": 22000,
+    "promoPrice": 22000,
+    "description": "Electric blue soda",
+    "isBestSeller": false
+  },
+  {
+    "id": "ref-8",
+    "name": "Lychee Rain",
+    "category": "Refresher",
+    "price": 16000,
+    "promoPrice": 16000,
+    "description": "Lychee flavored drink",
+    "isBestSeller": false
+  },
+  {
+    "id": "ref-9",
+    "name": "Lychee Green Mist",
+    "category": "Refresher",
+    "price": 22000,
+    "promoPrice": 22000,
+    "description": "Green mist with lychee",
+    "isBestSeller": false
+  },
+  {
+    "id": "ref-10",
+    "name": "Blue Ocean",
+    "category": "Refresher",
+    "price": 16000,
+    "promoPrice": 16000,
+    "description": "Ocean blue drink",
+    "isBestSeller": false
+  },
+  {
+    "id": "ref-11",
+    "name": "Wild Mint",
+    "category": "Refresher",
+    "price": 16000,
+    "promoPrice": 16000,
+    "description": "Wild mint flavor",
+    "isBestSeller": false
+  },
+  {
+    "id": "ref-12",
+    "name": "Peach Fizz",
+    "category": "Refresher",
+    "price": 22000,
+    "promoPrice": 22000,
+    "description": "Fizzy peach drink",
+    "isBestSeller": false
+  },
+  {
+    "id": "latte-1",
+    "name": "Butterscotch Coffee",
+    "category": "Flavoured Latte",
+    "price": 22000,
+    "promoPrice": 20000,
+    "description": "Butterscotch flavored latte",
+    "isBestSeller": true
+  },
+  {
+    "id": "latte-2",
+    "name": "Hazelnut Coffee",
+    "category": "Flavoured Latte",
+    "price": 22000,
+    "promoPrice": 20000,
+    "description": "Hazelnut flavored latte",
+    "isBestSeller": false
+  },
+  {
+    "id": "latte-3",
+    "name": "Silky Vanilla Coffee",
+    "category": "Flavoured Latte",
+    "price": 22000,
+    "promoPrice": 20000,
+    "description": "Silky vanilla latte",
+    "isBestSeller": false
+  },
+  {
+    "id": "latte-4",
+    "name": "Aires Coffee",
+    "category": "Flavoured Latte",
+    "price": 22000,
+    "promoPrice": 20000,
+    "description": "Special Aires blend",
+    "isBestSeller": false
+  },
+  {
+    "id": "latte-5",
+    "name": "Caramel Coffee",
+    "category": "Flavoured Latte",
+    "price": 22000,
+    "promoPrice": 20000,
+    "description": "Caramel flavored latte",
+    "isBestSeller": false
+  },
+  {
+    "id": "latte-6",
+    "name": "Caramel Popcorn Latte",
+    "category": "Flavoured Latte",
+    "price": 22000,
+    "promoPrice": 20000,
+    "description": "Latte with caramel popcorn flavor",
+    "isBestSeller": true
+  },
+  {
+    "id": "yakult-1",
+    "name": "Strawberry Zing",
+    "category": "Yakult Series",
+    "price": 20000,
+    "promoPrice": 20000,
+    "description": "Strawberry Yakult drink",
+    "isBestSeller": false
+  },
+  {
+    "id": "yakult-2",
+    "name": "Mango Tropical",
+    "category": "Yakult Series",
+    "price": 20000,
+    "promoPrice": 20000,
+    "description": "Mango Yakult drink",
+    "isBestSeller": false
+  },
+  {
+    "id": "yakult-3",
+    "name": "Lychee Zest",
+    "category": "Yakult Series",
+    "price": 20000,
+    "promoPrice": 20000,
+    "description": "Lychee Yakult drink",
+    "isBestSeller": false
+  },
+  {
+    "id": "snack-1",
+    "name": "French Fries",
+    "category": "Snack",
+    "price": 15000,
+    "promoPrice": null,
+    "description": "Crispy french fries",
+    "isBestSeller": true
+  },
+  {
+    "id": "snack-2",
+    "name": "Chicken Nugget",
+    "category": "Snack",
+    "price": 15000,
+    "promoPrice": null,
+    "description": "Golden chicken nuggets",
+    "isBestSeller": false
+  },
+  {
+    "id": "snack-3",
+    "name": "Onion Ring",
+    "category": "Snack",
+    "price": 15000,
+    "promoPrice": null,
+    "description": "Crispy onion rings",
+    "isBestSeller": false
+  },
+  {
+    "id": "snack-4",
+    "name": "Mix Platter",
+    "category": "Snack",
+    "price": 18000,
+    "promoPrice": null,
+    "description": "Mixed snack platter",
+    "isBestSeller": true
+  },
+  {
+    "id": "snack-5",
+    "name": "Choco Banana",
+    "category": "Snack",
+    "price": 15000,
+    "promoPrice": null,
+    "description": "Chocolate covered banana",
+    "isBestSeller": false
+  },
+  {
+    "id": "addon-1",
+    "name": "Single Shot Espresso",
+    "category": "Add On",
+    "price": 5000,
+    "promoPrice": null,
+    "description": "Extra shot of espresso",
+    "isBestSeller": false
+  }
+]
